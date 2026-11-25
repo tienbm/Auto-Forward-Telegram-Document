@@ -28,7 +28,7 @@ Choose **Use Regex** when one rule should match several words or a changing text
 
 ### Example: replace links and mentions
 
-**Pattern:** `(@|www|https?)S+`\
+**Pattern:** `(@|www|https?)\S+`\
 **Replacement:** `@Auto_Forward_Messages_Bot`
 
 **Before:** Visit https://example.com or contact @username for more info.
