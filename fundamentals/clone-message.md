@@ -12,7 +12,7 @@ This command is used for cloning (mirror) chats/channels or users messages from 
 ✅ **Web** → [web.autoforwardtelegram.com](https://web.autoforwardtelegram.com/)
 {% endhint %}
 
-#### Part1: Clone Messages from One Channel to Another&#x20;
+#### Part1: Clone Messages from One Channel to Another
 
 {% embed url="https://youtu.be/iIlr8c7vDCQ" %}
 
@@ -41,20 +41,20 @@ This command is used for cloning (mirror) chats/channels or users messages from 
 * **Copy a old message** from **Channel/Group/Topic/User** to **Your Channel/Group/Topic**
 * **Copy all history** **message** from **Channel/Group/Topic/User** to **Your Channel/Group/Topic/Topic**
 * **Backup message** from **Channel/Group/User** to **Your Channel/Group/Topic**
-* **Copy/ Backup** with **Feature Advance**&#x20;
-  * [**Filters**](clone-message.md#filters-clone)&#x20;
-  * [**Cleaner**](clone-message.md#cleaner-clone)&#x20;
+* **Copy/ Backup** with **Feature Advance**
+  * [**Filters**](clone-message.md#filters-clone)
+  * [**Cleaner**](clone-message.md#cleaner-clone)
   * [**Whitelist**](clone-message.md#blacklist-and-whitelist)
   * [**Blacklist**](clone-message.md#blacklist-and-whitelist)
-  * [**Replace**](clone-message.md#replace-clone)&#x20;
+  * [**Replace**](clone-message.md#replace-clone)
   * [**Add Header and Footer to post Clone**](clone-message.md#add-header-and-footer-when-clone)
   * [**Show header forward**](clone-message.md#show-header-forward-when-clone)
 
-## &#x20;❇️ How To Run Command Clone?
+## ❇️ How To Run Command Clone?
 
 Here are a few example syntax on how to do this
 
-Type **/getchanel** or **/getgroup** or **/getuser** on Auto Forward Telegram before using this command to get **SOURCE\_CHAT\_ID** and **TARGET\_CHAT\_ID**&#x20;
+Type **/getchanel** or **/getgroup** or **/getuser** on Auto Forward Telegram before using this command to get **SOURCE\_CHAT\_ID** and **TARGET\_CHAT\_ID**
 
 {% code title="➡️ Command Syntax" overflow="wrap" %}
 ```
@@ -74,7 +74,7 @@ Type **/getchanel** or **/getgroup** or **/getuser** on Auto Forward Telegram be
 
 #### ❇️ **Example** ❇️
 
-&#x20;I have a Channel Source have name is **Source Chat Demo** with **ID = 1656164752** and **Target** is channel have name is **Target Chat Demo** with **ID = 1716791967**
+I have a Channel Source have name is **Source Chat Demo** with **ID = 1656164752** and **Target** is channel have name is **Target Chat Demo** with **ID = 1716791967**
 
 ➡️ I want clone 100 message start from first message and each copy is spaced 5 seconds apart
 
@@ -84,7 +84,7 @@ Type **/getchanel** or **/getgroup** or **/getuser** on Auto Forward Telegram be
 ```
 {% endcode %}
 
-➡️ I  want **clone** **10 message** **start from first message** and each copy is spaced **10 seconds** apart
+➡️ I want **clone** **10 message** **start from first message** and each copy is spaced **10 seconds** apart
 
 {% code title="Use Syntax" overflow="wrap" %}
 ```
@@ -100,7 +100,7 @@ Type **/getchanel** or **/getgroup** or **/getuser** on Auto Forward Telegram be
 ```
 {% endcode %}
 
-❇️  **Example For Group Topics to Channel**
+❇️ **Example For Group Topics to Channel**
 
 I have a **Group Source** have support **Topics,** group name is **Topics Group Test** with **ID = 1894696594** and [**Topic\_ID**](clone-message.md#how-to-get-topic-id) **= 2 and Target** is channel have name **Target Chat Demo** with **ID = 1716791967**
 
@@ -114,7 +114,7 @@ I have a **Group Source** have support **Topics,** group name is **Topics Group 
 
 ❇️ **Example For Group Topics to Group Topics**
 
-&#x20;I have a **Group Source** have support **Topics,** group name is **Topics Group Test** with **ID = 1894696594** and [**Topic\_ID**](clone-message.md#how-to-get-topic-id) **= 2** and a **Group Target** have support **Topics,** group name is **Target** **Topics Group Test** with **ID = 1818893682** and [**Topic\_ID**](clone-message.md#how-to-get-topic-id) **= 2**&#x20;
+I have a **Group Source** have support **Topics,** group name is **Topics Group Test** with **ID = 1894696594** and [**Topic\_ID**](clone-message.md#how-to-get-topic-id) **= 2** and a **Group Target** have support **Topics,** group name is **Target** **Topics Group Test** with **ID = 1818893682** and [**Topic\_ID**](clone-message.md#how-to-get-topic-id) **= 2**
 
 ➡️ I want **clone** **10 message** in **Topic\_ID =2** and **start from** [**message\_id**](clone-message.md#how-to-get-message-id-start) **is 7** and each copy is spaced **3 seconds** apart to **Group Target have** [**Topic\_ID**](clone-message.md#how-to-get-topic-id) **=4**
 
@@ -128,7 +128,7 @@ I have a **Group Source** have support **Topics,** group name is **Topics Group 
 
 1. From Source Clone scroll to message you want start copy
 2. Click right click select **Copy Post Link** from **Message**
-3. We will receive link same like **"https://t.me/c/1656164752/7553"**&#x20;
+3. We will receive link same like **"https://t.me/c/1656164752/7553"**
 4. Copy Message\_ID is last path, corresponding = **7553**
 
 <figure><img src="../.gitbook/assets/ezgif-1-9b127a6fb3.gif" alt=""><figcaption></figcaption></figure>
@@ -140,8 +140,8 @@ I have a **Group Source** have support **Topics,** group name is **Topics Group 
 {% endhint %}
 
 1. From Group Source Clone or Target
-2. &#x20;Click right click select **Copy Post Link** from **Message**
-3. We will receive link same like **"https://t.me/c/1656164752/2/7553"**&#x20;
+2. Click right click select **Copy Post Link** from **Message**
+3. We will receive link same like **"https://t.me/c/1656164752/2/7553"**
 4. Copy **Topic\_ID** is path near the end, corresponding = **2**
 
 <figure><img src="../.gitbook/assets/ezgif-5-6bb84cc97f.gif" alt=""><figcaption><p>How to get TopicID</p></figcaption></figure>
@@ -158,9 +158,9 @@ Clone Message
 ```
 {% endcode %}
 
-**start\_id**: is a list of message IDs separated by commas will clone ([How to Get](clone-message.md#how-to-get-message-id-start)) {**Optional**, **Default = 2**}.&#x20;
+**start\_id**: is a list of message IDs separated by commas will clone ([How to Get](clone-message.md#how-to-get-message-id-start)) {**Optional**, **Default = 2**}.
 
-❇️ **Example** ❇️&#x20;
+❇️ **Example** ❇️
 
 {% code overflow="wrap" %}
 ```
@@ -178,7 +178,7 @@ From BOT **Auto Forward Messages** type **/clone** or click Menu and **select /c
 
 ### Filters Clone
 
-This menu is used to filters messages by type when process clone.&#x20;
+This menu is used to filters messages by type when process clone.
 
 {% code title="Describe Status" %}
 ```
@@ -251,11 +251,11 @@ If you do not have a **blacklist**, you can create it by following these [instru
 
 ### ✅ Activate/Deactivate Whitelist/BlackList for a Clone
 
-**1.**  Select **Whitelist or Blacklist** from **Menu Clone to show list Whitelist or BlackList**
+**1.** Select **Whitelist or Blacklist** from **Menu Clone to show list Whitelist or BlackList**
 
 <figure><img src="../.gitbook/assets/ezgif-5-7e3dcb4983.gif" alt=""><figcaption><p>Select <strong>Whitelist or Blacklist</strong></p></figcaption></figure>
 
-**2.**  Click to your **Whitelist** you want to **Activate or Deactivate** for Clone
+**2.** Click to your **Whitelist** you want to **Activate or Deactivate** for Clone
 
 {% code title="Describe Status" overflow="wrap" %}
 ```
@@ -268,17 +268,17 @@ If you do not have a **blacklist**, you can create it by following these [instru
 
 ### Replace Clone
 
-**This is feature help replace content before clone**&#x20;
+**This is feature help replace content before clone**
 
 {% hint style="info" %}
 If you do not have a **replace**, you can create it by following these [instructions](replace-create-and-management/#create-new-replace)
 {% endhint %}
 
-**1.**  Select **Replace** from **Menu Clone to show list Replace**
+**1.** Select **Replace** from **Menu Clone to show list Replace**
 
 <figure><img src="../.gitbook/assets/ezgif-5-815707ce84.gif" alt=""><figcaption><p>Select <strong>Replace</strong> from <strong>Menu Clone</strong></p></figcaption></figure>
 
-**2.**  Click to your **Replace** you want to **Activate or Deactivate** for Clone
+**2.** Click to your **Replace** you want to **Activate or Deactivate** for Clone
 
 {% code title="Describe Status" overflow="wrap" %}
 ```
@@ -287,7 +287,7 @@ If you do not have a **replace**, you can create it by following these [instruct
 ```
 {% endcode %}
 
-<figure><img src="../.gitbook/assets/ezgif-5-cb2550752d (1).gif" alt=""><figcaption><p><strong>Activate or Deactivate</strong> for Clone</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ezgif-5-cb2550752d.gif" alt=""><figcaption><p><strong>Activate or Deactivate</strong> for Clone</p></figcaption></figure>
 
 {% embed url="https://youtu.be/3iDXBZG0DKs" %}
 
@@ -299,62 +299,62 @@ You can add a header or footer for each post when clone to channels target
 
 {% tabs %}
 {% tab title="Instructions" %}
-To reach this first you will need to type **/clone** on **Auto Forward Telegram BOT.** Now click on  **Add Header or Add Footer** ➡️&#x20;
+To reach this first you will need to type **/clone** on **Auto Forward Telegram BOT.** Now click on **Add Header or Add Footer** ➡️
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (180).png" alt=""><figcaption></figcaption></figure>
 
-&#x20; ➡️ **Enter text content you want show .**
+➡️ **Enter text content you want show .**
 
 #### Or it can be a display reference to some value as follows
 
 📖 Use Short code to refer:
 
-&#x20; ➡️  **Enter EMPTY if you don't want to show the header.**&#x20;
+➡️ **Enter EMPTY if you don't want to show the header.**
 
-&#x20; ➡️ **\n** if you want break line.
+➡️ **\n** if you want break line.
 
-&#x20; ➡️ **\t** if you want spaces.
+➡️ **\t** if you want spaces.
 
-&#x20; ➡️ **\[\[ORIGIN\_USERNAME]]** if you want to show the sender username
+➡️ **\[\[ORIGIN\_USERNAME]]** if you want to show the sender username
 
-&#x20; ➡️ **\[\[ORIGIN\_USERID]]** if you want to show the sender userid
+➡️ **\[\[ORIGIN\_USERID]]** if you want to show the sender userid
 
-&#x20; ➡️ **\[\[ORIGIN\_TEXT]]** if you want to show original content.&#x20;
+➡️ **\[\[ORIGIN\_TEXT]]** if you want to show original content.
 
-&#x20; ➡️ **\[\[ORIGIN\_NAME]]** if you want to show the sender name or name original channel.&#x20;
+➡️ **\[\[ORIGIN\_NAME]]** if you want to show the sender name or name original channel.
 
-&#x20; ➡️ **\[\[ORIGIN\_POST\_ID]]** if you want show Post ID origin.&#x20;
+➡️ **\[\[ORIGIN\_POST\_ID]]** if you want show Post ID origin.
 
-&#x20; ➡️ **\[\[ORIGIN\_CHAT\_ID]]** if you want show CHAT ID origin.
+➡️ **\[\[ORIGIN\_CHAT\_ID]]** if you want show CHAT ID origin.
 
-&#x20; ➡️ **\[\[ORIGIN\_QUOTED\_TEXT]]** if you want to display the original post's QUOTED TEXT.
+➡️ **\[\[ORIGIN\_QUOTED\_TEXT]]** if you want to display the original post's QUOTED TEXT.
 
-&#x20; ➡️ **\[\[ORIGIN\_NAME\_URL]]** if you want to show the original link.
+➡️ **\[\[ORIGIN\_NAME\_URL]]** if you want to show the original link.
 
-&#x20; ➡️ **\[\[FROM\_USER]]** if you want to show the username of sender.
+➡️ **\[\[FROM\_USER]]** if you want to show the username of sender.
 
-&#x20; ➡️ **\[\[SOURCE\_NAME]]** if you want to show forward source name.
+➡️ **\[\[SOURCE\_NAME]]** if you want to show forward source name.
 
-&#x20; ➡️ **\[\[SENDER\_CHAT]]** if you want to show name display of sender.
+➡️ **\[\[SENDER\_CHAT]]** if you want to show name display of sender.
 
-&#x20; ➡️ **\[\[FORWARD\_FROM\_CHAT]]** if you want to show message owner name
+➡️ **\[\[FORWARD\_FROM\_CHAT]]** if you want to show message owner name
 
-&#x20; ➡️ **\[\[ORIGIN\_POST\_DATE]]** if you want to show post date created
+➡️ **\[\[ORIGIN\_POST\_DATE]]** if you want to show post date created
 
-&#x20; ➡️ **\[\[ORIGIN\_DESCRIPTION]]** if you want to show description of channel or group
+➡️ **\[\[ORIGIN\_DESCRIPTION]]** if you want to show description of channel or group
 {% endtab %}
 {% endtabs %}
 
 ## Show header forward when clone
 
 {% hint style="info" %}
-**Show Header Forwarder :** check ✅ if you want all clone messages will be prefixed with "Forwarded from ...".&#x20;
+**Show Header Forwarder :** check ✅ if you want all clone messages will be prefixed with "Forwarded from ...".
 {% endhint %}
 
 {% tabs %}
 {% tab title="Instructions" %}
 <figure><img src="../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
 
-To reach this first you will need to type **/clone** on **Auto Forward Telegram BOT.** Now click on  **Show Header Forwarder** ➡️&#x20;
+To reach this first you will need to type **/clone** on **Auto Forward Telegram BOT.** Now click on **Show Header Forwarder** ➡️
 {% endtab %}
 {% endtabs %}

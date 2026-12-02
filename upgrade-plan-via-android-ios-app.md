@@ -1,6 +1,6 @@
 # ⏫ Upgrade Plan via Android/IOS App
 
-<figure><img src=".gitbook/assets/image (170).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="success" %}
 ### **Download Mobile App or use Web**
@@ -14,7 +14,7 @@ To get info login please to [https://t.me/AutoForwardNew\_Bot](https://t.me/Auto
 
 <figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
-3. &#x20;After copy info account and back to app select Login with Account and fill info and click **Login Now**.
+3. After copy info account and back to app select Login with Account and fill info and click **Login Now**.
 
 <figure><img src=".gitbook/assets/image (13).png" alt="" width="374"><figcaption></figcaption></figure>
 
@@ -22,10 +22,10 @@ To get info login please to [https://t.me/AutoForwardNew\_Bot](https://t.me/Auto
 
 4. At Home Autoforward click to **item Upgrade** then select package want join.
 
-![](<.gitbook/assets/photo_3_2024-08-09_12-00-58 (1).jpg>)![](<.gitbook/assets/photo_2024-08-09_12-05-31 (1).jpg>)
+![](.gitbook/assets/photo_3_2024-08-09_12-00-58.jpg) ![](.gitbook/assets/photo_2024-08-09_12-05-31.jpg)
 
 5. **Click to Subscribe to pay and please wait few seconds to completed.**
 
-![](.gitbook/assets/Screenshot_20230311-151215.png)![](.gitbook/assets/Screenshot_20230311-150952.png)
+![](.gitbook/assets/Screenshot_20230311-151215.png) ![](.gitbook/assets/Screenshot_20230311-150952.png)
 
-6. **Final. if have issue please send screenshot or copy payment info send to** [**Supporter**](https://t.me/BotRedFoxBot)[ ](https://t.me/BotRedFoxBot) **. Thankyou**
+6. **Final. if have issue please send screenshot or copy payment info send to** [**Supporter**](https://t.me/BotRedFoxBot)[ ](https://t.me/BotRedFoxBot)**. Thankyou**

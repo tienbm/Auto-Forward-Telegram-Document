@@ -30,7 +30,7 @@ The **Whitelist** feature allows you to define a list of **approved users, group
 
 1. Open the [Auto Forward mobile app](https://docs-v2.autoforwardtelegram.com/mobile-app/how-to-download-app-for-mobile).
 2. Go to the **Dashboard**.
-3. Tap on the  **Whitelist** icon (highlighted below).
+3. Tap on the **Whitelist** icon (highlighted below).
 
 <div align="left"><figure><img src="../../.gitbook/assets/image (42).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
@@ -41,11 +41,9 @@ The **Whitelist** feature allows you to define a list of **approved users, group
 
 <div align="left"><figure><img src="../../.gitbook/assets/image (41).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-
-
 Next Tap on the **Add New** button (as shown in the image below):
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (44).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (43).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## **2. Create Whitelist Rule**
 
@@ -53,12 +51,12 @@ Next Tap on the **Add New** button (as shown in the image below):
 
 #### **Options for Blacklist Apply To**
 
-1.  **Post:**&#x20;
+1.  **Post:**
 
     ```
     Check each message one by one — both original posts and replies.
     ```
-2.  **Reply:**&#x20;
+2.  **Reply:**
 
     <pre data-overflow="wrap"><code>Check only the first post in a thread. If it matches, all its replies will be forwarded
     </code></pre>
@@ -71,23 +69,23 @@ You can choose one of the following **Whitelist Types**:
 * **Regex**: Use Regular Expressions (Regex) for advanced filtering.
 * **Whitelist by User**: Whitelist messages from specific users.
 
-### **1.  Enter a Label**
+### **1. Enter a Label**
 
 * Add a **Label** to identify your whitelist rule.
 * Example: `trusted_words` or `filter_links`.
 
-### **2.**  Select Whitelist Type
+### **2.** Select Whitelist Type
 
 * **Basic**: Enter one or more words (separate them with commas).
   * Example: `hello,cat,dog`.
 * **Regex**: Use a regex pattern for advanced filtering.
   * Example: `\bhello\b` (matches the word "hello" fully).
 
-### **3.**  Full Content (Optional)
+### **3.** Full Content (Optional)
 
 * You can paste the original content to test or match against the rule.
 
-### **4.**  Apply to Tasks (Optional)
+### **4.** Apply to Tasks (Optional)
 
 * In the **Apply For Task** field, select a specific task if needed.
 
@@ -209,8 +207,6 @@ Choose Video duration, Video size, or Document size from the Filter type dropdow
 
 <figure><img src="../../.gitbook/assets/clipboard (1).png" alt=""><figcaption></figcaption></figure>
 
-
-
 #### How matching works
 
 Whitelist rules use OR: a message can pass when it matches any one whitelist rule. Separate rules such as ≥ 30s and <= 60s do not create a 30–60 second range. A matching blacklist rule takes priority.
@@ -219,9 +215,7 @@ Video duration and video size rules apply only to Telegram videos. Document size
 
 Albums are handled as a whole: every photo or video in an album must pass the filters for the album to be forwarded. The app does not split an album.
 
-<figure><img src="../../.gitbook/assets/clipboard (2).png" alt=""><figcaption></figcaption></figure>
-
-
+<figure><img src="../../.gitbook/assets/clipboard.png" alt=""><figcaption></figcaption></figure>
 
 #### Create a media whitelist
 

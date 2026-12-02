@@ -3,7 +3,7 @@
 {% hint style="info" %}
 This feature is help **Forward Channel/Group/User to one or more Topics in Group** and
 
-**Forward one or more Topics in Group to Channel/Group/User**&#x20;
+**Forward one or more Topics in Group to Channel/Group/User**
 {% endhint %}
 
 {% hint style="danger" %}
@@ -11,7 +11,7 @@ This feature is help **Forward Channel/Group/User to one or more Topics in Group
 * **Topics are only supported when the source or target is a Group**
 {% endhint %}
 
-## &#x20;❇️ If you don't have any task forward. Please create first
+## ❇️ If you don't have any task forward. Please create first
 
 ### 👉 Create New Task AutoForward
 
@@ -68,10 +68,10 @@ This feature is help **Forward Channel/Group/User to one or more Topics in Group
 **Stop task with label work1 in list**\
 `/forward stop work1`<br>
 
-**Set delay 30 seconds to each message with label work1** \
+**Set delay 30 seconds to each message with label work1**\
 `/forward delay work1 30`<br>
 
-**Set maximum time limit to receive message edit event from SOURCE\_ID is 30 seconds with label work1** \
+**Set maximum time limit to receive message edit event from SOURCE\_ID is 30 seconds with label work1**\
 `/forward max_time_edit work1 30`
 
 \
@@ -83,7 +83,7 @@ This feature is help **Forward Channel/Group/User to one or more Topics in Group
 {% endtab %}
 {% endtabs %}
 
-## ❇️ How to activate topic for Task Forward?&#x20;
+## ❇️ How to activate topic for Task Forward?
 
 ### 👉 Forward From <mark style="color:blue;">Channel/Group/User</mark> to <mark style="color:green;">One or More Topics</mark> in Task
 
@@ -100,7 +100,7 @@ This feature is help **Forward Channel/Group/User to one or more Topics in Group
 {% tabs %}
 {% tab title="Instructions" %}
 **1.** After typing the command, select **Manage Forwarding Tasks** or **Show ALL** to show all your list Task.\
-**2.** Next click a **Task**  you want settings.
+**2.** Next click a **Task** you want settings.
 
 <figure><img src="../.gitbook/assets/image (100).png" alt=""><figcaption><p>Detail Task</p></figcaption></figure>
 
@@ -118,7 +118,7 @@ This feature is help **Forward Channel/Group/User to one or more Topics in Group
 
 5. **Done**
 
-<figure><img src="../.gitbook/assets/ezgif-2-6c3cffa4f6 (1).gif" alt=""><figcaption><p>Activated Topics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ezgif-2-6c3cffa4f6.gif" alt=""><figcaption><p>Activated Topics</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 
@@ -137,7 +137,7 @@ This feature is help **Forward Channel/Group/User to one or more Topics in Group
 {% tabs %}
 {% tab title="Instructions" %}
 **1.** After typing the command, select **Manage Forwarding Tasks** or **Show ALL** to show all your list Task.\
-**2.** Next click a **Task**  you want settings.
+**2.** Next click a **Task** you want settings.
 
 <figure><img src="../.gitbook/assets/image (100).png" alt=""><figcaption><p>Detail Task</p></figcaption></figure>
 

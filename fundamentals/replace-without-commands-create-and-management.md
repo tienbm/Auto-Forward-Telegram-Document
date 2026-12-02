@@ -31,8 +31,6 @@ When you want to change words, simple characters with another word
 3. **Follow the instructions from bot**
 4. **DONE**
 
-
-
 ![](../.gitbook/assets/ezgif-5-1a75fe0d0f.gif)
 {% endtab %}
 {% endtabs %}
@@ -51,23 +49,15 @@ When you want to change words, characters, complex phrases to another content. R
 We do not support usage of regex, you are on your own if you decide to use regex. Only use it if you know what you are doing.
 {% endhint %}
 
-
-
 1. Use Command **/replace** after select **Create With Advanced Mode**
 2. Select **Use Regex**
 3. **Enter the label name for replace setting**
 4. **Follow the instructions from bot**
 5. **DONE**
 
-
-
 ➡️ **Example for** change **good** or **bad** to **hello**
 
-
-
 ![Create a replace with regex](../.gitbook/assets/ezgif-3-007f839716.gif)
-
-
 
 ![Active replace and demo](../.gitbook/assets/ezgif-3-3a9e21d344.gif)
 {% endtab %}
@@ -77,17 +67,11 @@ We do not support usage of regex, you are on your own if you decide to use regex
 When you want to change a sticker to a sticker another
 {% endhint %}
 
-
-
 1. Use Command **/replace** after select **Create With Advanced Mode**
 2. Select **Use Sticker**
 3. **Enter the label name for replace setting**
 4. **Follow the instructions from bot**
 5. **DONE**
-
-
-
-
 
 ![Create a replace with sticker](../.gitbook/assets/ezgif-5-2809a7f661.gif)
 {% endtab %}
@@ -95,20 +79,18 @@ When you want to change a sticker to a sticker another
 
 ### ✅ Apply/Disable Replace For a Task
 
+**1.** From **Auto Forward Messages BOT** [Choose Task ](how-to-settings-for-task/)you want Apply
 
+**2.** Select 🔐 **Advanced Configuration** from **Menu Setting**
 
-**1.**  From **Auto Forward Messages BOT** [Choose Task ](how-to-settings-for-task/)you want Apply
+**3.** Select **Replace** from **Menu Advanced Configuration to show list replace**
 
-**2.**  Select 🔐 **Advanced Configuration** from **Menu Setting**
-
-**3.**  Select **Replace** from **Menu Advanced Configuration to show list replace**
-
-**4.**  Click a your replace you want to **Activate or Deactivate** for Task
+**4.** Click a your replace you want to **Activate or Deactivate** for Task
 
 {% hint style="info" %}
 Describe Status
 
-🚫  **is status Deactivated**
+🚫 **is status Deactivated**
 
 ✅ **is status Activated**
 {% endhint %}
@@ -129,4 +111,4 @@ Use command **/replace** after select **Show All** ▶️
 
 Use command **/replace** after select **CLEAR ALL**
 
-<figure><img src="../.gitbook/assets/removereplace (1).gif" alt=""><figcaption><p>Remove All Replace</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/removereplace.gif" alt=""><figcaption><p>Remove All Replace</p></figcaption></figure>

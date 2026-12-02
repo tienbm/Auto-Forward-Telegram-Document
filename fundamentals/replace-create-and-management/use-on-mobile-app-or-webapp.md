@@ -83,9 +83,9 @@ Follow these steps to create a replace rule:
 1.  **Label** (_Required_):
 
     * Enter a name for your replace rule. The label must meet the following guidelines:
-      * <mark style="color:orange;">**Length**</mark><mark style="color:orange;">: Less than</mark> <mark style="color:orange;"></mark><mark style="color:orange;">**20 characters**</mark><mark style="color:orange;">.</mark>
+      * <mark style="color:orange;">**Length**</mark><mark style="color:orange;">: Less than</mark> <mark style="color:orange;">**20 characters**</mark><mark style="color:orange;">.</mark>
       * <mark style="color:orange;">**Characters**</mark><mark style="color:orange;">: Only letters (</mark><mark style="color:orange;">**a-z**</mark><mark style="color:orange;">), numbers (</mark><mark style="color:orange;">**0-9**</mark><mark style="color:orange;">), hyphens (</mark><mark style="color:orange;">**-**</mark><mark style="color:orange;">), and underscores (</mark><mark style="color:orange;">**\_**</mark><mark style="color:orange;">).</mark>
-      * <mark style="color:orange;">**Case-Insensitive**</mark><mark style="color:orange;">:</mark> <mark style="color:orange;"></mark><mark style="color:orange;">`example`</mark> <mark style="color:orange;"></mark><mark style="color:orange;">and</mark> <mark style="color:orange;"></mark><mark style="color:orange;">`Example`</mark> <mark style="color:orange;"></mark><mark style="color:orange;">are treated the same.</mark>
+      * <mark style="color:orange;">**Case-Insensitive**</mark><mark style="color:orange;">:</mark> <mark style="color:orange;">`example`</mark> <mark style="color:orange;">and</mark> <mark style="color:orange;">`Example`</mark> <mark style="color:orange;">are treated the same.</mark>
       * <mark style="color:orange;">**No Whitespace**</mark><mark style="color:orange;">: Spaces are not allowed.</mark>
 
     **Examples of valid labels**:
@@ -225,7 +225,7 @@ BUY  UUDCHF M30 at 2023.06.16 15:30
 
 **Input**:
 
-* **Original Words**: ^(Take\&#x73;_&#x70;rofit\s_\d(?:➡️|👉)at)`t`
+* **Original Words**: ^(Take\&#x73;_profit\s_\d(?:➡️|👉)at)`t`
 * **New Words Replace**: `TP`
 
 **Example Message**:
@@ -312,7 +312,7 @@ The **Replace Power** feature is an advanced tool that allows you to apply **mul
 3. Use **Regex** for advanced text modifications.
 4. Each syntax rule corresponds to one line.
 
-Replace Power allows you to add **multiple replacement rules**.&#x20;
+Replace Power allows you to add **multiple replacement rules**.
 
 **For example:**
 
@@ -330,8 +330,6 @@ Replace Power allows you to add **multiple replacement rules**.&#x20;
 ### **Using Shortcodes in Replace Features**
 
 Shortcodes allow you to dynamically insert message details like sender names, message IDs, and original text when creating replacement rules. These shortcodes can be used across all **Replace Types**, including **Basic**, **Regex**, and **Replace Power**.
-
-
 
 Shortcodes can be used in the following **Replace Types**:
 
@@ -509,7 +507,7 @@ The **Remove Lines Without Keywords** feature allows you to keep specific lines 
 
 #### **Steps to Use the Feature in the App**
 
-1. Choose  **Keep Lines with Keywords** as your Replace Type.
+1. Choose **Keep Lines with Keywords** as your Replace Type.
 2. Configure the rule:
    * **Enter Keyword**
    * Tap **+ New Keyword** to add multiple keywords.
@@ -522,7 +520,7 @@ The **Remove Lines Without Keywords** feature allows you to keep specific lines 
 
 #### **Example Scenario**
 
-<figure><img src="../../.gitbook/assets/image (62).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (61).png" alt=""><figcaption></figcaption></figure>
 
 #### **Original Message**
 

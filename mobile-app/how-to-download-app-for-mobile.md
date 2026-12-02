@@ -7,11 +7,8 @@ description: >-
 
 # 📱 How to download App For Mobile
 
-<figure><img src="../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 
 🟢 **For Android** : [Click To Download On Google Play](https://bit.ly/autoforward-for-telegram-android)
 
 🟢 **For IOS**: [Click To Download On Apple Store](https://bit.ly/autoforward-for-telegram-ios)
-
-
-

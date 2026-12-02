@@ -21,9 +21,9 @@ You can add a header or footer for each post when forward to channels target
 
 {% embed url="https://youtu.be/9njoEAe5a78" %}
 
-### How to add Header - Footer use  App/Web
+### How to add Header - Footer use App/Web
 
-<figure><img src="../.gitbook/assets/image (252).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (251).png" alt=""><figcaption></figcaption></figure>
 
 #### What Are Headers and Footers in Telegram Forwarded Messages?
 
@@ -130,7 +130,7 @@ Shortcodes are special tags that get replaced automatically in forwarded message
 
 * **EMPTY** – Use this if you don’t want to show the header.
 * **\n** – Line break.
-* &#x20;**\t** – Add a tab space (horizontal spacing).
+* **\t** – Add a tab space (horizontal spacing).
 
 ***
 
@@ -226,8 +226,6 @@ Shortcodes are special tags that get replaced automatically in forwarded message
 
 * **\[\[RANDOM\_EMOJI]]** – A random emoji from a predefined collection.
 * **\[\[RANDOM\_NUMBER]]** – A random number between 1–1000.
-
-
 {% endtab %}
 {% endtabs %}
 
@@ -293,4 +291,3 @@ Ideal for marketing, engagement, and avoiding repetitive content
 **Finaly Click Done.**
 
 ***
-

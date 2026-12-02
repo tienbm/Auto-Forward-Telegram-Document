@@ -55,7 +55,7 @@ The **Blacklist** feature allows you to define a list of blocked users, groups, 
 
 Tap on the **Add New** button to create a new Blacklist rule.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (210).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/image (43).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ***
 
@@ -65,12 +65,12 @@ Tap on the **Add New** button to create a new Blacklist rule.
 
 #### **Options for Blacklist Apply To**
 
-1.  **Post:**&#x20;
+1.  **Post:**
 
     ```
     Check each message one by one — both original posts and replies.
     ```
-2.  **Reply:**&#x20;
+2.  **Reply:**
 
     <pre data-overflow="wrap"><code>Check only the first post in a thread. If it matches, all its replies will not be forwarded.
     </code></pre>
@@ -330,7 +330,7 @@ The **Blacklist By User** feature allows you to block messages from specific use
 
 Blacklist media filters block Telegram videos by duration or size and Telegram documents by size. They are available for Forward and Clone connections on active Platinum and Trial Platinum plans. A matching blacklist rule blocks the message and takes priority over a whitelist match.
 
-Choose Video duration for Telegram video runtime (seconds or minutes), Video size for Telegram video file size, or Document size for files sent as Telegram documents, including videos sent as documents. Each rule has one condition using >, >=, <, <=, or = and a decimal value. Duration units are s or m; size units are KB, MB, or GB. Examples: ≥ 30s, > 10MB, and  > 100MB.
+Choose Video duration for Telegram video runtime (seconds or minutes), Video size for Telegram video file size, or Document size for files sent as Telegram documents, including videos sent as documents. Each rule has one condition using >, >=, <, <=, or = and a decimal value. Duration units are s or m; size units are KB, MB, or GB. Examples: ≥ 30s, > 10MB, and > 100MB.
 
 #### How matching works
 
@@ -338,9 +338,7 @@ A matching blacklist rule blocks the message even when a whitelist rule also mat
 
 Albums are forwarded as a whole only when every photo or video passes the filters. A blacklist match on any member blocks the entire album; albums are never split.<img src="../../.gitbook/assets/clipboard (4).png" alt="" data-size="line">
 
-<figure><img src="../../.gitbook/assets/clipboard (5).png" alt=""><figcaption></figcaption></figure>
-
-
+<figure><img src="../../.gitbook/assets/clipboard (4).png" alt=""><figcaption></figcaption></figure>
 
 #### Create a media blacklist
 

@@ -14,8 +14,6 @@
 
 ## Genearal
 
-***
-
 * [Setup Topics for a Forwarding Task](setup-topics-for-a-forwarding-task.md)
 * [Album Delivery Mode](album-delivery-mode.md)
 
@@ -48,8 +46,9 @@
 ## Modify Content
 
 * [Replace Content](modify-content/replace-content/README.md)
-  * [Sticker Replace — Replace a Sticker with Text or Another Sticker](modify-content/replace-content/sticker-replace-replace-a-sticker-with-text-or-another-sticker.md)
+  * [Add Photo by Text Pattern](modify-content/replace-content/add-photo-by-text-pattern.md)
   * [Replace photos by caption](modify-content/replace-content/replace-photos-by-caption.md)
+  * [Sticker Replace — Replace a Sticker with Text or Another Sticker](modify-content/replace-content/sticker-replace-replace-a-sticker-with-text-or-another-sticker.md)
   * [Basic — Replace or Remove Text](modify-content/replace-content/basic-replace-or-remove-text.md)
   * [Use Regex — Replace Text Patterns](modify-content/replace-content/use-regex-replace-text-patterns.md)
   * [Remove Empty Lines — Close Gaps in Messages](modify-content/replace-content/remove-empty-lines-close-gaps-in-messages.md)
