@@ -12,50 +12,54 @@ icon: whatsapp
 ✅ **Web** → [web.autoforwardtelegram.com](https://web.autoforwardtelegram.com/)
 {% endhint %}
 
-AutoForward can send new messages from one or more Telegram sources to a WhatsApp contact, group, or newsletter. Connect your WhatsApp account by scanning a QR code, choose the destination, create a **Publish Task**, and send a test message.
-
-This guide uses AutoForward's current QR-based WhatsApp connection. You do not need to enter a Phone number ID or Access token in this connection flow.
+AutoForward Messages can forward new messages from one or more Telegram chats to WhatsApp contacts, groups, or newsletters. On **Home**, select **Create Task**, choose your Telegram sources, and select **WhatsApp** on **Targets**. Use an existing WhatsApp connection or link your account with a **QR code** or **Phone number**, then choose where to send the messages.
 
 {% embed url="https://www.youtube.com/watch?v=G6fAYRLG1G8" %}
 
-### What you need
+#### What you need
 
-Before you begin, prepare:
+* An AutoForward Messages account connected to Telegram, with access to the channels, groups, or chats you want to forward from.
+* The **External Publish** add-on. If WhatsApp shows **Unlock Publish** on **Targets**, select it and follow the prompts.
+* A WhatsApp account that can send messages to the destinations you want to use. Have your primary WhatsApp phone ready if you need to link the account.
 
-* An AutoForward account that is signed in and connected to Telegram.
-* Access to the Telegram channel, group, or chat that you want to monitor.
-* An active **External Publish** addon.
-* An active WhatsApp account on the phone that you will use to scan the QR code.
-* Permission to view and send messages to the WhatsApp contact, group, or newsletter that should receive the messages.
+#### How it works
 
-### How it works
+Once the forwarding task is running, AutoForward sends new messages from the selected Telegram sources to each selected WhatsApp destination.
 
-```
-Telegram source(s) → AutoForward Publish Task → WhatsApp connection → WhatsApp destination
-```
+* You can select one or more WhatsApp destinations in the same task. The picker supports contacts, groups, and newsletters (WhatsApp channels).
+* WhatsApp receives message text and media captions. Telegram media files, earlier messages, and later edits or deletions stay in Telegram.
+* AutoForward supports one linked WhatsApp account and reuses it across forwarding tasks.
 
-WhatsApp Publish has a few important rules:
+### Choose Telegram sources and WhatsApp destinations
 
-* It publishes **new messages only** after the task is created.
-* Each task uses one WhatsApp destination: a **Contact**, **Group**, or **Newsletter**.
-* WhatsApp receives the message text or caption. Telegram binary media files are not sent.
-* Telegram message edits and deletes are not mirrored to WhatsApp.
-* AutoForward supports one WhatsApp connection. If a WhatsApp connection already exists, it is reused.
+In AutoForward Messages, use **Create Task** to choose which Telegram chats to forward from and where their new messages should go in WhatsApp.
 
-### 1. Open Publish and manage connections
+#### 1. Open Create Task
 
-1. Open AutoForward and go to **Home**.
+1. On **Home**, select **Create Task**. If you use the **+** menu on mobile, open it and select **Create Task**.
 
-<figure><img src="../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (65).png" alt=""><figcaption></figcaption></figure>
 
-1. Select **Publish**.
-2. On the Publish Tasks page, select **Manage Accounts**.
-3. Confirm that the **Platform Accounts** page opens.
-4. Select **Add Account**.
+#### 2. Choose the Telegram sources
 
-If **External Publish** is not active, complete the addon unlock flow and return to **Publish**.
+1. On **Select Source Forward**, select one or more Telegram channels, groups, or chats you want to forward messages from.
+2. Select **NEXT STEP** to open **Targets**.
 
-<figure><img src="../.gitbook/assets/image (326).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
+
+#### 3. Choose WhatsApp as the target
+
+1. On **Targets**, select **WhatsApp** under **Choose provider**. If the WhatsApp card shows **Unlock Publish**, select it and follow the prompts to activate the **External Publish** add-on.
+
+<figure><img src="../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
+
+#### 4. Select and save WhatsApp destinations
+
+1. On **Set up destination**, select the WhatsApp account marked **Connected**, then select **Next Step**. If you're linking WhatsApp for the first time, select **Add connection** and follow the prompts. If the account shows **Reconnect required**, select **Reconnect connection**.
+2. Select **Choose WhatsApp destination**. Choose one or more contacts, groups, or newsletters, then select **Use this destination**.
+3. Select **Save**. The selected WhatsApp destinations now appear on **Targets**.
+
+<figure><img src="../.gitbook/assets/image (120).png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Add a WhatsApp connection
 
